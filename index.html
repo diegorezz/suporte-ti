@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hudson · Suporte de TI</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2096%2096%22%3E%3Crect%20x%3D%226%22%20y%3D%2210%22%20width%3D%2284%22%20height%3D%2260%22%20rx%3D%2210%22%20fill%3D%22%230f3a30%22/%3E%3Cpath%20d%3D%22M40%2070h16v10h14v8H26v-8h14z%22%20fill%3D%22%230f3a30%22/%3E%3Cpath%20d%3D%22M30%2040l13%2013%2024-26%22%20fill%3D%22none%22%20stroke%3D%22%23f4bf3a%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
+<meta name="description" content="Suporte de TI para pequenas empresas: impressora, computador lento, instalação e atualização. Agende pelo WhatsApp.">
+<style>
+:root{--tinta:#16211d;--noite:#0f3a30;--verde:#17705a;--amarelo:#f4bf3a;--nevoa:#eef3f1;--linha:#ccdad4;--suave:#4f605a;--raio:6px;--secao:64px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{color:var(--tinta);background:#fff;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:var(--verde)}
+.topo{background:var(--noite);color:#fff}
+.menu{position:sticky;top:0;z-index:5;background:var(--noite);color:#fff;border-bottom:1px solid #2a554a}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.links{display:flex;align-items:center;gap:24px}
+.sec{display:none}
+.btn.peq{padding:9px 16px;font-size:.95rem}
+.marca{font-weight:700;line-height:1.25}
+.marca span{display:block;font-weight:400;font-size:.85rem;color:#b3ccc3}
+.links .sec{color:#fff;font-size:.95rem;text-decoration:none}
+.links .sec:hover{text-decoration:underline}
+.hero{padding-top:52px;padding-bottom:60px}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.08;letter-spacing:-.025em;max-width:16em;margin-bottom:20px}
+.hero p{font-size:1.12rem;color:#cde0d9;max-width:34em;margin-bottom:30px}
+.btn{display:inline-block;background:var(--amarelo);color:var(--tinta);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:var(--raio)}
+.btn:hover{filter:brightness(1.07)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+section{padding:var(--secao) 0;scroll-margin-top:76px}
+h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.015em;margin-bottom:26px}
+.servico{border-top:2px solid var(--tinta);padding:26px 0 30px;display:grid;gap:14px}
+h3{font-size:1.3rem;line-height:1.3}
+.servico p{max-width:34em}
+.servico .fora{color:var(--suave);font-size:.95rem;margin-top:8px}
+.servico a{font-weight:700;justify-self:start;text-underline-offset:5px;padding:6px 0}
+.faixa{background:var(--nevoa)}
+ol{list-style:none;counter-reset:p}
+ol li{counter-increment:p;position:relative;padding:0 0 30px 56px;max-width:36em}
+ol li::before{content:counter(p);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--verde);color:#fff;font-weight:700;display:grid;place-items:center}
+ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bottom:6px;width:2px;background:var(--linha)}
+ol li:last-child{padding-bottom:0}
+ol strong{display:block;font-size:1.1rem;line-height:36px;margin-bottom:4px}
+.intro{color:var(--suave);margin-top:-12px;margin-bottom:30px;max-width:20em}
+details{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:600;padding:18px 0}
+details p{padding-bottom:20px;color:var(--suave);max-width:40em}
+.fim{background:var(--noite);color:#fff}
+.fim p{color:#cde0d9;max-width:34em;margin-bottom:26px}
+.fim h2{margin-bottom:12px}
+footer{padding:22px 0;font-size:.9rem;color:var(--suave)}
+@media(min-width:800px){
+ .servico{grid-template-columns:1fr 1.7fr 200px;gap:32px;align-items:start}
+ .servico a{justify-self:end}
+ .sec{display:inline}
+ .duas{display:grid;grid-template-columns:1fr 1.7fr;gap:32px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.acoes{display:flex;align-items:center;gap:12px}
+.perfil{display:flex;border-radius:50%}
+.perfil img{width:44px;height:44px;border-radius:50%;border:2px solid var(--amarelo)}
+</style>
+</head>
+<body>
+<nav class="menu"><div class="w barra">
+    <a class="logo" href="#" aria-label="Hudson, suporte de TI: voltar ao topo"><svg width="40" height="40" aria-hidden="true" viewBox="0 0 96 96"><rect x="6" y="10" width="84" height="60" rx="10" fill="#fff"/><path d="M40 70h16v10h14v8H26v-8h14z" fill="#fff"/><path d="M30 40l13 13 24-26" fill="none" stroke="#0f3a30" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="marca">Hudson<span>Suporte de TI</span></span></a>
+    <div class="links"><a class="sec" href="#servicos">Serviços</a><a class="sec" href="#como">Como funciona</a>
+    <div class="acoes"><a class="perfil" href="https://github.com/diegorezz" target="_blank" rel="noopener" aria-label="Portfólio de Hudson no GitHub" title="Ver portfólio"><img src="data:image/jpeg;base64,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" alt="Foto de Hudson" width="40" height="40"></a><a class="btn peq" data-msg="Olá, Hudson. Preciso de suporte de TI.">WhatsApp</a></div></div>
+</div></nav>
+<header class="topo">
+  <div class="w hero">
+    <h1>O computador travou a tarefa?<br>Chame no WhatsApp.</h1>
+    <p>Suporte para pequenas empresas sempre que você precisar. Sem mensalidade e com soluções pensadas e adaptadas para o seu negócio.</p>
+    <a class="btn" data-msg="Olá, Hudson. Preciso de suporte de TI.">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section id="servicos"><div class="w">
+    <h2>Serviços</h2>
+    <div class="servico">
+      <h3>Impressora e scanner</h3>
+      <div><p>Instalação e correção de falhas de impressão e digitalização: cabos, driver e fila de documentos presos. O teste final é feito no seu computador.</p>
+      <p class="fora">Não inclui problemas na rede ou no roteador.</p></div>
+      <a data-msg="Olá, Hudson. Preciso de ajuda com a impressora.">Agendar atendimento</a>
+    </div>
+    <div class="servico">
+      <h3>Computador lento ou travando</h3>
+      <div><p>Diagnóstico da causa, limpeza do sistema, revisão dos programas que abrem junto com o Windows e verificação de vírus.</p>
+      <p class="fora">Se houver peça a trocar, você recebe o orçamento e decide.</p></div>
+      <a data-msg="Olá, Hudson. Tenho um computador lento ou travando.">Agendar atendimento</a>
+    </div>
+    <div class="servico">
+      <h3>Instalação e atualização</h3>
+      <div><p>Atualização do Windows e dos drivers e instalação dos programas usados no dia a dia, conferidos antes da entrega.</p>
+      <p class="fora">Programas pagos precisam de licença em nome do cliente.</p></div>
+      <a data-msg="Olá, Hudson. Preciso de instalação ou atualização. Os programas são: ">Agendar atendimento</a>
+    </div>
+  </div></section>
+
+  <section class="faixa" id="como"><div class="w duas">
+    <div><h2>Como funciona o atendimento</h2>
+    <p class="intro">Do diagnóstico à entrega, nada é feito sem a sua aprovação.</p></div>
+    <ol>
+      <li><strong>Triagem e Estudo</strong>Etapa destinada à coleta de informações (o que parou e desde quando). O objetivo aqui é entender.</li>
+      <li><strong>Orçamento e Proposta</strong>Apresentação de proposta com orçamento. Agendamento somente com aprovação do cliente.</li>
+      <li><strong>Atendimento</strong>No horário marcado (remoto ou local). Antes de qualquer alteração de risco, copio os arquivos importantes para garantir o backup.</li>
+      <li><strong>Testes e Resultados</strong>Conferimos juntos, com relatório de execução entregue ao final do atendimento. A garantia do serviço é de 90 dias.</li>
+    </ol>
+  </div></section>
+
+  <section><div class="w duas">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details><summary>Preciso contratar um plano?</summary><p>Não. Você chama quando precisar e paga pelo atendimento realizado.</p></details>
+      <details><summary>O serviço tem garantia?</summary><p>Sim, 90 dias sobre o serviço feito.</p></details>
+      <details><summary>Vou perder meus arquivos?</summary><p>Antes de qualquer alteração de risco, faço cópia do que é importante. Avise quais pastas e sistemas não podem faltar.</p></details>
+      <details><summary>E se o meu problema não estiver na lista?</summary><p>Mande uma mensagem. Se não for algo que eu resolva, digo logo.</p></details>
+    </div>
+  </div></section>
+
+  <section class="fim"><div class="w">
+    <h2>Seu trabalho não precisa ficar parado.</h2>
+    <p>O que vem travando seus resultados? Conte todos os detalhes, vamos pensar em uma solução.</p>
+    <a class="btn" data-msg="Olá, Hudson. Equipamento: &#10;O que acontece: &#10;Desde quando: ">Solicitar atendimento</a>
+  </div></section>
+</main>
+
+<footer><div class="w">Hudson, suporte de TI para pequenas empresas. Atendimento com horário agendado.</div></footer>
+
+<script>
+// Coloque o número com 55 + DDD, só dígitos. Ex.: 5571XXXXXXXXX
+var WHATSAPP = "5571981930606";
+document.querySelectorAll("a[data-msg]").forEach(function (a) {
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+</script>
+</body>
+</html>
