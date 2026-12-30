@@ -9,8 +9,8 @@ Suporte para pequenas empresas sempre que você precisar. Sem mensalidade e com 
 - Impressora e scanner
 - Computador lento ou travando
 - Instalação e atualização
+- Sites e Gestão
 
-Problemas de rede e roteador não estão incluídos.
 
 ## Como funciona
 
