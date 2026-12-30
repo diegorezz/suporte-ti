@@ -1,6 +1,6 @@
 # Hudson · Suporte de TI
 
-Site do meu serviço de suporte de TI avulso para pequenas empresas, sem mensalidade.
+Suporte para pequenas empresas sempre que você precisar. Sem mensalidade e com soluções pensadas e adaptadas para o seu negócio.
 
 **Acesse:** https://diegorezz.github.io/suporte-ti/
 
